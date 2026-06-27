@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f6f5;
+  color: #1f2a1f;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #1b4332;
+  padding: 0.9rem 2rem;
+  color: white;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar-link {
+  color: #d8f3dc;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.page-content {
+  max-width: 1366px;
+  margin: 0 auto;
+  padding: 0 1.5rem 2rem 1.5rem;
+}
+
+.page-container {
+  padding-top: 1rem;
+}
+
+.page-subtitle {
+  color: #4a5a4a;
+  margin-top: -0.4rem;
+  margin-bottom: 1.2rem;
+  max-width: 800px;
+}
+
+.filtros-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: flex-start;
+  background-color: white;
+  border-radius: 10px;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.filtro-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+  flex: 1 1 220px;
+}
+
+.filtro-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 0.35rem;
+  color: #2d6a4f;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.erro-inicializacao {
+  max-width: 600px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background-color: #fff3f3;
+  border: 1px solid #e57373;
+  border-radius: 10px;
+  text-align: center;
+}
+
+@media (max-width: 1366px) {
+  .filtro-card {
+    min-width: 180px;
+  }
+}
