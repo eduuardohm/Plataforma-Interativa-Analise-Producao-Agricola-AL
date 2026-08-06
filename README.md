@@ -1,5 +1,11 @@
 # PAM Alagoas — Plataforma Interativa de Análise da Produção Agrícola
 
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Dash](https://img.shields.io/badge/Dash-Framework-0A66C2)
+![Plotly](https://img.shields.io/badge/Plotly-Visualization-purple)
+![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-orange)
+![NumPy](https://img.shields.io/badge/NumPy-Scientific_Computing-blue)
+
 Aplicação desenvolvida em **Dash** e **Plotly** para exploração interativa dos dados da **Produção Agrícola Municipal (PAM/IBGE)** dos municípios de Alagoas, abrangendo o período de **2001 a 2024**.
 
 O sistema disponibiliza visualizações interativas que auxiliam na análise espacial e temporal da produção agrícola do estado, permitindo a exploração dos dados por meio de mapas coropléticos, animações e filtros dinâmicos.
@@ -15,6 +21,20 @@ Este projeto foi desenvolvido como **trabalho final da disciplina de Visualizaç
 - Bar Chart Race para análise da evolução da produção ao longo do tempo;
 - Filtros interativos para cultura, indicador e ano;
 - Interface web construída com Dash e Plotly.
+
+## Demonstração
+
+<!-- <p align="center">
+  <img src="docs/map.png" width="800">
+</p> -->
+
+<p align="center">
+  <img src="docs/map_recording.gif" width="800">
+</p>
+
+<p align="center">
+  <img src="docs/bar_chart.png" width="800">
+</p>
 
 ## Como executar
 
@@ -88,6 +108,26 @@ http://localhost:8050
     ├── map_service.py                   # Lógica do mapa coroplético (RF03–RF07)
     └── race_service.py                  # Lógica do Bar Chart Race (RF08–RF14)
 ```
+
+## Competências demonstradas
+
+- Desenvolvimento de dashboards analíticos com Dash
+- Visualização geoespacial utilizando mapas coropléticos
+- Manipulação de dados com Pandas
+- Análise exploratória de dados (EDA)
+- Construção de visualizações interativas com Plotly
+- Tratamento e preparação de dados públicos
+- Organização modular da aplicação
+
+## Resultados
+
+A aplicação permite:
+
+- Explorar a evolução da produção agrícola entre 2001 e 2024;
+- Comparar municípios de Alagoas por cultura agrícola;
+- Identificar padrões espaciais da produção;
+- Visualizar mudanças temporais por meio de animações;
+- Apoiar análises exploratórias de dados públicos.
 
 ## Fonte dos dados
 
